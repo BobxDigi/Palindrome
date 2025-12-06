@@ -1,0 +1,33 @@
+<!-- 
+    Author: J. Johnson II 
+    Palindrome Checker Assignment 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Palindrome Checker</title>
+<style>
+body {background-color:#f2f5ff; font-family:Arial, sans-serif; text-align:center; padding:20px;}
+#mainBox {background:#fff; border:1px solid #ccc; border-radius:10px; width:400px; margin:0 auto; padding:20px;}
+#checkBtn {padding:10px 20px; margin-top:15px; font-size:16px;}
+#resultBox {margin-top:15px; font-size:18px; font-weight:bold;}
+#mirrorLogo {width:120px; margin-bottom:10px;}
+</style>
+</head>
+<body>
+<div id="mainBox">
+<img id="mirrorLogo" src="mirror_logo.jpg">
+<h2>Palindrome Checker</h2>
+<p>Enter a word or phrase and click Check</p>
+<form id="palForm">
+<input type="text" id="userText" required placeholder="Type here...">
+<br>
+<button id="checkBtn" type="submit">Check</button>
+</form>
+<div id="resultBox">Waiting for input...</div>
+<div id="continueBox"></div>
+</div>
+<script src="palindrome.js"></script>
+</body>
+</html>
